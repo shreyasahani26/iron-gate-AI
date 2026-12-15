@@ -1,0 +1,8 @@
+streamlit
+groq
+langgraph
+pydantic
+httpx
+python-dotenv
+plotly
+pandas
