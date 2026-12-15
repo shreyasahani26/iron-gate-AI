@@ -33,10 +33,4 @@ flowchart LR
     D --> E{Risk Gate}
     E -->|Score >= Threshold| F[Block Merge + Remediation Patch]
     E -->|Passed| G[Approve + SARIF Export]
-🚀 Local Installation & Setup
-1. Clone the repository
-git clone [https://github.com/shreyasahani26/iron-gate-AI.git](https://github.com/shreyasahani26/iron-gate-AI.git)
-cd iron-gate-AI
-2.Install dependencies pip install -r requirements.txt
-3.Set your Groq API key =“KEY"
-4. Launch the Command Center streamlit run app.py
+
